@@ -1,0 +1,34 @@
+import React from 'react';
+import NavBar from './Components/NavBar';
+import Home from './Components/Home';
+import About from './Components/About';
+import Projects from './Components/Projects';
+import Contact from './Components/Contact';
+import Experience from './Components/Experience';
+import { BackgroundBeams } from './Components/ui/background-beams';
+
+
+function App() {
+  const divStyle = {
+    background: "rgba(4,8,17)"
+  };
+
+  return (
+    <>
+      <NavBar />
+      <div style={divStyle} className='w-full h-full rounded-md bg-neutral-950 relative flex flex-col antialiased' >
+        <Home />
+        <About />
+        <Experience />
+        <Projects />
+        <Contact />
+        {/* <Footer /> */}
+      </div>
+      <BackgroundBeams />
+      {/* </div> */}
+    </>
+  );
+}
+
+export default App;
+
