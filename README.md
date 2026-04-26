@@ -1,10 +1,10 @@
-# Portfolio - Ansh Jatana
+# Portfolio - Ankush Maurya
 
 Welcome to my portfolio! This project showcases my work as a developer, highlighting various projects I have worked on, with live links to view the projects and corresponding GitHub repositories.
 
 ## 🌟 Live Demo
 
-Check out the live portfolio here: [portfolio-anshh.netlify.app](https://portfolio-anshh.netlify.app/)
+
 
 ## 🛠️ Technologies Used
 
@@ -27,8 +27,7 @@ Check out the live portfolio here: [portfolio-anshh.netlify.app](https://portfol
 
 ## 📧 Get in Touch
 
-I’m always open to discussing new projects, creative ideas, or opportunities to be part of your visions. Feel free to connect with me via the contact section on my portfolio or through [LinkedIn](https://www.linkedin.com/in/ansh-jatana-10b446205).
-
+I’m always open to discussing new projects, creative ideas, or opportunities to be part of your visions. Feel free to connect with me via the contact section on my portfolio.
 ## 🤝 Contributing
 
 If you’d like to contribute to this project, feel free to fork the repository and submit a pull request with your improvements or suggestions.
