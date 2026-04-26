@@ -1,6 +1,6 @@
 import React from "react";
 import memoji from "../assets/memoji.webp";
-import { Linkedin, Github, Instagram, Twitter } from "lucide-react";
+import { Linkedin, Github } from "lucide-react";
 import { LinkPreview } from "./ui/link-preview";
 import { CardContainer } from "./ui/3d-card";
 // import { Meteors } from "./ui/meteors";
@@ -60,24 +60,6 @@ const About = () => {
               <a href="https://github.com/AnkushMaurya07" target="_blank" rel="noreferrer">
                 <button className="hover:scale-125 text-white duration-200">
                   <Github className="icons text-white" />
-                </button>
-              </a>
-            </LinkPreview>
-            <LinkPreview url="https://twitter.com/ankush_atom">
-              <a href="https://twitter.com/ankush_atom" target="_blank" rel="noreferrer">
-                <button className="hover:scale-125 text-white duration-200">
-                  <Twitter className="icons text-white" />
-                </button>
-              </a>
-            </LinkPreview>
-            <LinkPreview url="https://www.instagram.com/_thisguyisnuts/">
-              <a
-                href="https://www.instagram.com/_thisguyisnuts/"
-                target="_blank"
-                rel="noreferrer"
-              >
-                <button className="hover:scale-125 text-white duration-200">
-                  <Instagram className="icons text-white" />
                 </button>
               </a>
             </LinkPreview>
