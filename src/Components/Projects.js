@@ -1,7 +1,7 @@
 import React from "react";
 import { ArrowRight, Link, Github } from "lucide-react";
 import { CardContainer } from "./ui/3d-card";
-// import NinjaStudio from "../assets/NinjaStudio.avif";
+import NinjaStudio from "../assets/NinjaStudio.avif";
 
 const projects = [
   {
@@ -15,7 +15,7 @@ const projects = [
       "Structured backend and database schema with scalability in mind, keeping future feature expansion in focus."
     ],
     technologies: "React.js, Django REST Framework, PostgreSQL",
-    image: "../assets/NinjaStudio.avif",
+    image: NinjaStudio,
     liveURL: "#",
     githubURL: "",
     reverse: false
