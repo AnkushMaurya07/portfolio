@@ -1,6 +1,9 @@
 import React from "react";
 import { ArrowRight, Link, Github } from "lucide-react";
 import { CardContainer } from "./ui/3d-card";
+import kanhaiyaImg from "../assets/kanhaiya.png";
+import holidayImg from "../assets/holiday_international.png";
+import blogxyImg from "../assets/blogxy.png";
 
 const projects = [
   {
@@ -11,7 +14,7 @@ const projects = [
       "Optimized layout and navigation for better readability and a smooth browsing experience across devices.",
     ],
     technologies: "React.js, Tailwind CSS",
-    image: null,
+    image: kanhaiyaImg,
     liveURL: "https://www.kanhaiyacaterers.co.in/",
     githubURL: "",
     reverse: false,
@@ -24,7 +27,7 @@ const projects = [
       "Deployed the application on Vercel for fast, reliable access to live holiday listings and details.",
     ],
     technologies: "React.js, Tailwind CSS",
-    image: null,
+    image: holidayImg,
     liveURL: "https://holiday-website-five.vercel.app/",
     githubURL: "",
     reverse: true,
@@ -38,7 +41,7 @@ const projects = [
       "Structured backend APIs and PostgreSQL database schema with scalability and performance optimization in mind.",
     ],
     technologies: "React.js, Redux, Three.js, PostgreSQL",
-    image: null,
+    image: blogxyImg,
     liveURL: "https://blogxy.in",
     githubURL: "",
     reverse: false,
