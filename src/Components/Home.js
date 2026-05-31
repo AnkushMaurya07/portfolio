@@ -2,8 +2,10 @@ import React from "react";
 import ProfileImg from "../assets/Profile.avif";
 import { useTypewriter, Cursor } from "react-simple-typewriter";
 import { Download } from "lucide-react";
-import resume from "../assets/AnkushMaurya- RESUME.pdf";
 import { BackgroundGradient } from "./ui/background-gradient";
+
+const RESUME_URL =
+  "https://drive.google.com/file/d/1Ro1UbC2r_G7MYdYfe2quJMOGZU8ZUp4T/view?usp=sharing";
 
 const Home = () => {
   const [text] = useTypewriter({
@@ -35,7 +37,12 @@ const Home = () => {
         <p className="text-[18px] my-4 text-[lightgray]" id="about-me">
         Proficient in frontend development technologies including React.js, JavaScript, and Tailwind CSS, with expertise in building high-performance, responsive, and visually appealing web applications. Skilled in optimizing UI/UX, implementing modern design principles, and ensuring seamless user interactions across devices.
         </p>
-        <a href={resume} className="hover:cursor-pointer z-100" download="Resume">
+        <a
+          href={RESUME_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hover:cursor-pointer z-100"
+        >
           <div
             className="inline-flex h-12 animate-shimmer items-center justify-center rounded-lg bg-[linear-gradient(110deg,#000103,45%,#1e2631,55%,#000103)] bg-[length:200%_100%] px-3 font-medium text-white transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-slate-50"
             id="download-btn"

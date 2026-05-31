@@ -1,32 +1,74 @@
 import React from "react";
 import { ArrowRight, Link, Github } from "lucide-react";
 import { CardContainer } from "./ui/3d-card";
-import NinjaStudio from "../assets/NinjaStudio.avif";
 
 const projects = [
   {
-    name: "Famixor",
+    name: "Kanhaiya Caterers",
     description: [
-      "Building a secure platform to help families store, organize, and easily access important documents in one place.",
-      "Implemented JWT-based authentication and protected routes to ensure secure access and smooth user sessions.",
-      "Designed role-based access control (RBAC) to manage permissions for different family members and admins.",
-      "Developed document upload and storage features with structured categorization for better organization and retrieval.",
-      "Managed application state and routing using Redux Toolkit and React Router for better scalability and navigation.",
-      "Structured backend and database schema with scalability in mind, keeping future feature expansion in focus."
+      "Built a responsive catering business website showcasing services, menus, and contact options for clients in Raipur, Chhattisgarh.",
+      "Designed a clean, mobile-friendly UI to help visitors explore offerings and reach out for bookings quickly.",
+      "Optimized layout and navigation for better readability and a smooth browsing experience across devices.",
     ],
-    technologies: "React.js, Django REST Framework, PostgreSQL",
-    image: NinjaStudio,
-    liveURL: "#",
+    technologies: "React.js, Tailwind CSS",
+    image: null,
+    liveURL: "https://www.kanhaiyacaterers.co.in/",
     githubURL: "",
-    reverse: false
-  }
+    reverse: false,
+  },
+  {
+    name: "TechCherry Holidays",
+    description: [
+      "Developed a holiday booking website for exploring and planning travel packages with an engaging, modern interface.",
+      "Implemented responsive layouts and interactive UI components for a smooth user experience on all screen sizes.",
+      "Deployed the application on Vercel for fast, reliable access to live holiday listings and details.",
+    ],
+    technologies: "React.js, Tailwind CSS",
+    image: null,
+    liveURL: "https://holiday-website-five.vercel.app/",
+    githubURL: "",
+    reverse: true,
+  },
+  {
+    name: "BlogXy",
+    description: [
+      "Developed a social blogging platform where users can create, share, and explore blogs while connecting and messaging friends.",
+      "Implemented secure JWT-based authentication and protected routes for seamless and secure user access.",
+      "Built real-time style messaging and friend interaction features to enhance user engagement and communication.",
+      "Structured backend APIs and PostgreSQL database schema with scalability and performance optimization in mind.",
+    ],
+    technologies: "React.js, Redux, Three.js, PostgreSQL",
+    image: null,
+    liveURL: "https://blogxy.in",
+    githubURL: "",
+    reverse: false,
+  },
 ];
+
+const ProjectImage = ({ project }) => {
+  if (project.image) {
+    return (
+      <img
+        src={project.image}
+        alt={project.name}
+        className="rounded-md hover:scale-110 duration-150 w-full"
+      />
+    );
+  }
+
+  return (
+    <div className="w-full h-[280px] rounded-md bg-gray-800/80 border border-dashed border-gray-600 flex flex-col items-center justify-center text-center px-6">
+      <p className="text-[paleturquoise] font-semibold text-lg">{project.name}</p>
+      <p className="text-gray-400 text-sm mt-2">Project screenshot coming soon</p>
+    </div>
+  );
+};
 
 const Projects = () => {
   return (
-    <div id="projects" className="z-20" >
+    <div id="projects" className="z-20">
       <h3
-        className="text-white text-[30px]  font-semibold uppercase text-center mt-10 "
+        className="text-white text-[30px] font-semibold uppercase text-center mt-10"
         id="heading"
       >
         Projects
@@ -40,7 +82,7 @@ const Projects = () => {
 
       {projects.map((project, index) => (
         <div
-          key={index}
+          key={project.name}
           className={`flex ${
             project.reverse ? "flex-row-reverse" : ""
           } justify-evenly my-16 mx-10 items-center`}
@@ -53,41 +95,33 @@ const Projects = () => {
             id="project-image"
             className="w-[47%]"
           >
-            <CardContainer className="inter-var"><img
-              src={project.image}
-              alt={project.name}
-              className=" rounded-md hover:scale-110 duration-150 "
-            /></CardContainer>
+            <CardContainer className="inter-var">
+              <ProjectImage project={project} />
+            </CardContainer>
           </a>
-          <div
-            className="text-white text-[16px] w-[42%] mt-8"
-            id="project-text"
-          >
-            <h3 className="text-[32px] font-bold mb-2 " id="Project-heading">
+          <div className="text-white text-[16px] w-[42%] mt-8" id="project-text">
+            <h3 className="text-[32px] font-bold mb-2" id="Project-heading">
               {project.name}
             </h3>
             <p className="font-bold text-[paleturquoise] text-[16px]">
               Technology used: {project.technologies}
             </p>
             {project.description.map((desc, idx) => (
-              <p key={idx} className="flex mt-3 ">
-                <ArrowRight className="mr-2" />
+              <p key={idx} className="flex mt-3">
+                <ArrowRight className="mr-2 shrink-0" />
                 {desc}
               </p>
             ))}
             <br />
-            <div
-              className="flex justify-between  w-[290px]"
-              id="project-buttons"
-            >
-              <a href={project.liveURL} target="blank">
+            <div className="flex justify-between w-[290px]" id="project-buttons">
+              <a href={project.liveURL} target="_blank" rel="noreferrer">
                 <button className="flex items-center bg-white p-1.5 font-semibold text-black rounded-md hover:bg-gray-100 hover:scale-105 duration-200">
                   <Link />
                   Live URL
                 </button>
               </a>
               {project.githubURL && (
-                <a href={project.githubURL} target="blank">
+                <a href={project.githubURL} target="_blank" rel="noreferrer">
                   <button className="flex items-center bg-white font-semibold p-1.5 text-black rounded-md hover:bg-gray-100 hover:scale-105 duration-200">
                     <Github />
                     GitHub Link
