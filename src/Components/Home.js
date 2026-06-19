@@ -4,8 +4,7 @@ import { useTypewriter, Cursor } from "react-simple-typewriter";
 import { Download } from "lucide-react";
 import { BackgroundGradient } from "./ui/background-gradient";
 
-const RESUME_URL =
-  "https://drive.google.com/file/d/1Ro1UbC2r_G7MYdYfe2quJMOGZU8ZUp4T/view?usp=sharing";
+const RESUME_URL = "/Ankush_Maurya_Resume.pdf";
 
 const Home = () => {
   const [text] = useTypewriter({
@@ -39,8 +38,7 @@ const Home = () => {
         </p>
         <a
           href={RESUME_URL}
-          target="_blank"
-          rel="noopener noreferrer"
+          download="Ankush_Maurya_Resume.pdf"
           className="hover:cursor-pointer z-100"
         >
           <div

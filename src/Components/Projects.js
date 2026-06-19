@@ -4,6 +4,7 @@ import { CardContainer } from "./ui/3d-card";
 import kanhaiyaImg from "../assets/kanhaiya.png";
 import holidayImg from "../assets/holiday_international.png";
 import blogxyImg from "../assets/blogxy.png";
+import localhostAssistantImg from "../assets/localhost-assistant.png";
 
 const projects = [
   {
@@ -46,24 +47,42 @@ const projects = [
     githubURL: "",
     reverse: false,
   },
+  {
+    name: "LocalHost Assistant",
+    description: [
+      "Built a privacy-first local AI workspace with Next.js, TypeScript, and feature-based architecture.",
+      "Integrated Ollama proxy API routes for streaming chat and embeddings while keeping user data on-device.",
+      "Implemented LanceDB vector storage and semantic search with Dexie/IndexedDB persistence for conversations and settings.",
+      "Created document ingestion pipelines for PDF, DOCX, and TXT parsing, chunking, embedding, and RAG Q&A.",
+    ],
+    technologies: "Next.js, TypeScript, Ollama, Cursor, Claude, Copilot, LanceDB, ShadCN UI, Dexie, IndexedDB",
+    image: localhostAssistantImg,
+    liveURL: "",
+    githubURL: "https://github.com/AnkushMaurya07/the-localhost-assistant",
+    reverse: true,
+  },
 ];
 
 const ProjectImage = ({ project }) => {
-  if (project.image) {
-    return (
-      <img
-        src={project.image}
-        alt={project.name}
-        className="rounded-md hover:scale-110 duration-150 w-full"
-      />
-    );
-  }
-
-  return (
+  const content = project.image ? (
+    <img
+      src={project.image}
+      alt={project.name}
+      className="rounded-md hover:scale-110 duration-150 w-full"
+    />
+  ) : (
     <div className="w-full h-[280px] rounded-md bg-gray-800/80 border border-dashed border-gray-600 flex flex-col items-center justify-center text-center px-6">
       <p className="text-[paleturquoise] font-semibold text-lg">{project.name}</p>
       <p className="text-gray-400 text-sm mt-2">Project screenshot coming soon</p>
     </div>
+  );
+
+  return project.liveURL ? (
+    <a href={project.liveURL} target="_blank" rel="noreferrer">
+      {content}
+    </a>
+  ) : (
+    content
   );
 };
 
@@ -91,17 +110,11 @@ const Projects = () => {
           } justify-evenly my-16 mx-10 items-center`}
           id="project-div"
         >
-          <a
-            href={project.liveURL}
-            target="_blank"
-            rel="noreferrer"
-            id="project-image"
-            className="w-[47%]"
-          >
+          <div id="project-image" className="w-[47%]">
             <CardContainer className="inter-var">
               <ProjectImage project={project} />
             </CardContainer>
-          </a>
+          </div>
           <div className="text-white text-[16px] w-[42%] mt-8" id="project-text">
             <h3 className="text-[32px] font-bold mb-2" id="Project-heading">
               {project.name}
@@ -117,12 +130,14 @@ const Projects = () => {
             ))}
             <br />
             <div className="flex justify-between w-[290px]" id="project-buttons">
-              <a href={project.liveURL} target="_blank" rel="noreferrer">
-                <button className="flex items-center bg-white p-1.5 font-semibold text-black rounded-md hover:bg-gray-100 hover:scale-105 duration-200">
-                  <Link />
-                  Live URL
-                </button>
-              </a>
+              {project.liveURL && (
+                <a href={project.liveURL} target="_blank" rel="noreferrer">
+                  <button className="flex items-center bg-white p-1.5 font-semibold text-black rounded-md hover:bg-gray-100 hover:scale-105 duration-200">
+                    <Link />
+                    Live URL
+                  </button>
+                </a>
+              )}
               {project.githubURL && (
                 <a href={project.githubURL} target="_blank" rel="noreferrer">
                   <button className="flex items-center bg-white font-semibold p-1.5 text-black rounded-md hover:bg-gray-100 hover:scale-105 duration-200">

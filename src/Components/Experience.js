@@ -2,12 +2,13 @@ import React from "react";
 import { motion } from "framer-motion";
 import { AiFillHtml5, AiFillGithub } from "react-icons/ai";
 import { SiCss3, SiRedux, SiTailwindcss, SiBootstrap, SiMui } from "react-icons/si";
-import { BiLogoJavascript, BiLogoTypescript } from "react-icons/bi";
-import { FaReact } from "react-icons/fa";
+import { BiLogoJavascript, BiLogoTypescript, BiBot } from "react-icons/bi";
+import { FaReact, FaDatabase } from "react-icons/fa";
 import { BsGit } from "react-icons/bs";
+import { MdSearch, MdStorage } from "react-icons/md";
 import { LampContainer } from "./ui/lamp";
 
-
+  
 const technologies = [
   { Icon: AiFillHtml5, name: "HTML", color: "#E74625" },
   { Icon: SiCss3, name: "CSS", color: "#3057EC" },
@@ -20,6 +21,10 @@ const technologies = [
   { Icon: SiBootstrap, name: "Bootstrap", color: "#543C7A" },
   { Icon: BsGit, name: "Git", color: "#EE5032" },
   { Icon: AiFillGithub, name: "GitHub", color: "darkgray" },
+  { Icon: BiBot, name: "Ollama", color: "#00D084" },
+  { Icon: MdSearch, name: "RAG", color: "#FF6B6B" },
+  { Icon: MdStorage, name: "LanceDB", color: "#4285F4" },
+  { Icon: FaDatabase, name: "Vector Search", color: "#9C27B0" },
 ];
 // Animation variants for Framer Motion
 const containerVariants = {
