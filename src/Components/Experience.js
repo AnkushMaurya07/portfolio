@@ -8,7 +8,6 @@ import { BsGit } from "react-icons/bs";
 import { MdSearch, MdStorage } from "react-icons/md";
 import { LampContainer } from "./ui/lamp";
 
-  
 const technologies = [
   { Icon: AiFillHtml5, name: "HTML", color: "#E74625" },
   { Icon: SiCss3, name: "CSS", color: "#3057EC" },
@@ -75,7 +74,7 @@ const Experience = () => {
                   <p className="text-[paleturquoise] text-[16px]">Software Development Engineer</p>
                 </div>
               </div>
-              <p className="text-white text-[18px] font-medium">(Aug, 2024 - Present)</p>
+              <p className="text-white text-[18px] font-medium">(July, 2024 - May, 2026)</p>
             </motion.div>
 
             <motion.ul
