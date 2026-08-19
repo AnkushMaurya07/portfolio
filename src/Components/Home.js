@@ -1,5 +1,5 @@
 import React from "react";
-import ProfileImg from "../assets/Profile.avif";
+import ProfileImg from "../assets/ankush_.avif";
 import { useTypewriter, Cursor } from "react-simple-typewriter";
 import { Download } from "lucide-react";
 import { BackgroundGradient } from "./ui/background-gradient";
