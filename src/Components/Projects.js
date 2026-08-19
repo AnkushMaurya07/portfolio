@@ -4,9 +4,23 @@ import { CardContainer } from "./ui/3d-card";
 import kanhaiyaImg from "../assets/kanhaiya.png";
 import holidayImg from "../assets/holiday_international.png";
 import blogxyImg from "../assets/blogxy.png";
+import devgraphImg from "../assets/devgraph.png";
 import localhostAssistantImg from "../assets/localhost-assistant.png";
 
 const projects = [
+  {
+    name: "devgraph",
+    description: [
+      "A developer-focused graph visualization tool to explore project structure, dependencies, and contribution history.",
+      "Interactive UI for filtering, zooming, and inspecting nodes representing files, modules, and contributors.",
+      "Supports importing repository data and generating dynamic dependency graphs to aid refactoring and onboarding.",
+    ],
+    technologies: "React.js, D3.js, Tailwind CSS",
+    image: devgraphImg,
+    liveURL: "https://devgraph-blue.vercel.app/",
+    githubURL: "https://github.com/AnkushMaurya07/devgraph",
+    reverse: false,
+  },
   {
     name: "Kanhaiya Caterers",
     description: [
@@ -44,7 +58,7 @@ const projects = [
     technologies: "React.js, Redux, Three.js, PostgreSQL",
     image: blogxyImg,
     liveURL: "https://blogxy.in",
-    githubURL: "",
+    githubURL: "https://github.com/AnkushMaurya07/blogixy-frontend",
     reverse: false,
   },
   {

@@ -7,6 +7,8 @@ import { FaReact, FaDatabase } from "react-icons/fa";
 import { BsGit } from "react-icons/bs";
 import { MdSearch, MdStorage } from "react-icons/md";
 import { LampContainer } from "./ui/lamp";
+import yobisysImg from "../assets/yobisys.png";
+import techcherryImg from "../assets/techcherry.png";
 
 const technologies = [
   { Icon: AiFillHtml5, name: "HTML", color: "#E74625" },
@@ -65,7 +67,7 @@ const Experience = () => {
             >
               <div className="flex items-center gap-4">
                 <img
-                  src="https://res.cloudinary.com/doeqkxbmo/image/upload/v1712642608/web/Icons/uloy5mdkiat60stziju0.svg"
+                  src={yobisysImg}
                   className="w-[40px] h-[40px]"
                   alt="company-logo"
                 />
@@ -127,7 +129,7 @@ const Experience = () => {
             >
               <div className="flex items-center gap-4">
                 <img
-                  src="https://res.cloudinary.com/doeqkxbmo/image/upload/v1712642608/web/Icons/uloy5mdkiat60stziju0.svg"
+                  src={techcherryImg}
                   className="w-[40px] h-[40px]"
                   alt="company-logo"
                 />
