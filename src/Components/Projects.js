@@ -22,6 +22,20 @@ const projects = [
     reverse: false,
   },
   {
+    name: "BlogXy",
+    description: [
+      "Developed a social blogging platform where users can create, share, and explore blogs while connecting and messaging friends.",
+      "Implemented secure JWT-based authentication and protected routes for seamless and secure user access.",
+      "Built real-time style messaging and friend interaction features to enhance user engagement and communication.",
+      "Structured backend APIs and PostgreSQL database schema with scalability and performance optimization in mind.",
+    ],
+    technologies: "React.js, Redux, Three.js, PostgreSQL",
+    image: blogxyImg,
+    liveURL: "https://blogxy.in",
+    githubURL: "https://github.com/AnkushMaurya07/blogixy-frontend",
+    reverse: false,
+  },
+  {
     name: "Kanhaiya Caterers",
     description: [
       "Built a responsive catering business website showcasing services, menus, and contact options for clients in Raipur, Chhattisgarh.",
@@ -46,20 +60,6 @@ const projects = [
     liveURL: "https://holiday-website-five.vercel.app/",
     githubURL: "",
     reverse: true,
-  },
-  {
-    name: "BlogXy",
-    description: [
-      "Developed a social blogging platform where users can create, share, and explore blogs while connecting and messaging friends.",
-      "Implemented secure JWT-based authentication and protected routes for seamless and secure user access.",
-      "Built real-time style messaging and friend interaction features to enhance user engagement and communication.",
-      "Structured backend APIs and PostgreSQL database schema with scalability and performance optimization in mind.",
-    ],
-    technologies: "React.js, Redux, Three.js, PostgreSQL",
-    image: blogxyImg,
-    liveURL: "https://blogxy.in",
-    githubURL: "https://github.com/AnkushMaurya07/blogixy-frontend",
-    reverse: false,
   },
   {
     name: "LocalHost Assistant",
