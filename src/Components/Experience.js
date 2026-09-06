@@ -53,7 +53,7 @@ const Experience = () => {
           Work Experience
         </h3>
 
-        <div className="mt-6 max-w-4xl mx-auto space-y-12">
+        <div className="mt-6 max-w-4xl mx-auto space-y-12 px-4">
           {/* Yobisys Experience */}
           <motion.div
             className="bg-gray-800/50 p-6 rounded-lg border border-gray-700"
@@ -62,58 +62,86 @@ const Experience = () => {
             variants={containerVariants}
           >
             <motion.div
-              className="flex items-center justify-between mb-4"
+              className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between mb-4"
               variants={itemVariants}
             >
               <div className="flex items-center gap-4">
                 <img
                   src={yobisysImg}
-                  className="w-[40px] h-[40px]"
+                  className="w-[40px] h-[40px] shrink-0"
                   alt="company-logo"
                 />
                 <div>
-                  <h4 className="text-white text-[24px] font-semibold">Yobisys Software Solutions Pvt. Ltd.</h4>
-                  <p className="text-[paleturquoise] text-[16px]">Software Development Engineer</p>
+                  <h4 className="text-white text-[18px] sm:text-[24px] font-semibold">Yobisys Software Solutions Pvt. Ltd.</h4>
+                  <p className="text-[paleturquoise] text-[14px] sm:text-[16px]">Software Development Engineer</p>
                 </div>
               </div>
-              <p className="text-white text-[18px] font-medium">(July, 2024 - May, 2026)</p>
+              <p className="text-white text-[14px] sm:text-[18px] font-medium">(July, 2024 - May, 2026)</p>
             </motion.div>
 
             <motion.ul
-              className="text-white text-[16px] space-y-3 ml-16"
+              className="text-white text-[14px] sm:text-[16px] space-y-3 ml-0 sm:ml-16"
               initial="hidden"
               animate="visible"
               variants={containerVariants}
             >
               <motion.li variants={itemVariants} className="flex items-start gap-2">
                 <span className="text-[paleturquoise] mt-1">•</span>
-                <span>Built and scaled a SaaS-based ERP system handling 100+ monthly enquiries, reducing manual operations by 35% through workflow automation.</span>
+                <span>
+                  Engineered and maintained enterprise-grade ERP and e-commerce platforms using React.js, TypeScript, Redux Toolkit, and REST APIs, delivering scalable frontend solutions for customer management, workflow automation, and business operations.
+                </span>
               </motion.li>
+
               <motion.li variants={itemVariants} className="flex items-start gap-2">
                 <span className="text-[paleturquoise] mt-1">•</span>
-                <span>Designed and validated feature workflows using Claude and FigJam, collaborating with stakeholders through iterative reviews to ensure scalable and accurate implementation.</span>
+                <span>
+                  Owned features throughout the complete software development lifecycle, including requirement analysis, technical design, implementation, testing, deployment, and continuous enhancements within Agile development cycles.
+                </span>
               </motion.li>
+
               <motion.li variants={itemVariants} className="flex items-start gap-2">
                 <span className="text-[paleturquoise] mt-1">•</span>
-                <span>Optimized API integration and frontend state management, improving response time by 25% and reducing unnecessary re-renders.</span>
+                <span>
+                  Partnered with product managers, business stakeholders, UI/UX designers, backend engineers, and cross-functional teams to plan features, conduct client demonstrations, and deliver production-ready solutions aligned with business objectives.
+                </span>
               </motion.li>
+
               <motion.li variants={itemVariants} className="flex items-start gap-2">
                 <span className="text-[paleturquoise] mt-1">•</span>
-                <span>Developed and shipped core modules end-to-end, including enquiry, follow-up, and project conversion flows, improving process efficiency.</span>
+                <span>
+                  Designed and delivered enquiry, quotation, customer management, follow-up, and workflow automation modules processing 100+ monthly enquiries, reducing manual operational effort by approximately 35%.
+                </span>
               </motion.li>
+
               <motion.li variants={itemVariants} className="flex items-start gap-2">
                 <span className="text-[paleturquoise] mt-1">•</span>
-                <span>Leveraged Cursor for efficient API integration and frontend implementation, accelerating development cycles and minimizing integration issues.</span>
+                <span>
+                  Designed reusable component architecture, implemented custom React Hooks, and built scalable state management patterns using Redux Toolkit, improving maintainability and reducing unnecessary component re-renders by approximately 25%.
+                </span>
               </motion.li>
+
               <motion.li variants={itemVariants} className="flex items-start gap-2">
                 <span className="text-[paleturquoise] mt-1">•</span>
-                <span>Engineered a dynamic quotation system supporting multi-role logic and complex pricing workflows.</span>
+                <span>
+                  Implemented secure JWT authentication, Role-Based Access Control (RBAC), protected routing, and role-specific workflows across multiple ERP user roles.
+                </span>
               </motion.li>
+
               <motion.li variants={itemVariants} className="flex items-start gap-2">
                 <span className="text-[paleturquoise] mt-1">•</span>
-                <span>Enhanced UI/UX of the e-commerce platform using responsive design and performance optimizations, increasing user engagement.</span>
+                <span>
+                  Troubleshot and resolved frontend issues across browsers and devices while optimizing rendering performance, API interactions, and application responsiveness to improve overall user experience.
+                </span>
+              </motion.li>
+
+              <motion.li variants={itemVariants} className="flex items-start gap-2">
+                <span className="text-[paleturquoise] mt-1">•</span>
+                <span>
+                  Built responsive React.js applications during internship projects by developing reusable UI components, integrating REST APIs, and delivering maintainable frontend solutions for client projects.
+                </span>
               </motion.li>
             </motion.ul>
+
           </motion.div>
 
           {/* TechCherry Experience */}
@@ -124,25 +152,25 @@ const Experience = () => {
             variants={containerVariants}
           >
             <motion.div
-              className="flex items-center justify-between mb-4"
+              className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between mb-4"
               variants={itemVariants}
             >
               <div className="flex items-center gap-4">
                 <img
                   src={techcherryImg}
-                  className="w-[40px] h-[40px]"
+                  className="w-[40px] h-[40px] shrink-0"
                   alt="company-logo"
                 />
                 <div>
-                  <h4 className="text-white text-[24px] font-semibold">TechCherry Software Consultancy Services Pvt. Ltd.</h4>
-                  <p className="text-[paleturquoise] text-[16px]">Software Development Engineer Intern</p>
+                  <h4 className="text-white text-[18px] sm:text-[24px] font-semibold">TechCherry Software Consultancy Services Pvt. Ltd.</h4>
+                  <p className="text-[paleturquoise] text-[14px] sm:text-[16px]">Software Development Engineer Intern</p>
                 </div>
               </div>
-              <p className="text-white text-[18px] font-medium">(May, 2024 - July, 2024)</p>
+              <p className="text-white text-[14px] sm:text-[18px] font-medium">(May, 2024 - July, 2024)</p>
             </motion.div>
 
             <motion.ul
-              className="text-white text-[16px] space-y-3 ml-16"
+              className="text-white text-[14px] sm:text-[16px] space-y-3 ml-0 sm:ml-16"
               initial="hidden"
               animate="visible"
               variants={containerVariants}
@@ -172,7 +200,7 @@ const Experience = () => {
         </div>
       </div>
 
-      <LampContainer className={"pt-[530px] h-[300px]"}>
+      <LampContainer className={"pt-[280px] sm:pt-[400px] lg:pt-[530px] min-h-[240px] sm:h-[300px]"}>
         <h3 className="text-white text-[30px] font-semibold uppercase text-center mt-[80px]" id="heading">
           Tech Stack
         </h3>

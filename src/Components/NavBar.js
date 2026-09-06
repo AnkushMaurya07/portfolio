@@ -30,19 +30,19 @@ const NavBar = () => {
     },
   ];
   return (
-    <nav className="flex items-center justify-between w-full text-white z-30 fixed   bg-[rgb(4,8,17,0.8)] h-10 py-10 px-6">
+    <nav className="flex items-center justify-between w-full text-white z-30 fixed bg-[rgb(4,8,17,0.8)] min-h-[72px] py-3 px-3 sm:px-6">
       <h1
-        className="font-signature m-6  text-5xl font-bold cursor-pointer hover:scale-110 duration-200 "
+        className="font-signature m-2 sm:m-6 text-4xl sm:text-5xl font-bold cursor-pointer hover:scale-110 duration-200 "
         id="logo"
       >
         Ankush
       </h1>
 
       <ul className="hidden sm:flex text-[#ffffffc7] mr-10">
-        {array.map(({ id, link }) => (
+        {array.map(({ link }) => (
           <li
             className="mx-4 uppercase cursor-pointer hover:scale-125 duration-200 "
-            key={id}
+            key={link}
           >
             <Link to={link} smooth={true} duration={900}>
               {link}
@@ -58,12 +58,12 @@ const NavBar = () => {
       </div>
       {nav ? (
         <ul className="flex sm:hidden  flex-col text-[#ffffffc7]  bg-[rgb(4,8,17,0.7)] absolute py-2  items-center justify-center top-16 left-0 w-full ">
-          {array.map(({ id, link }) => (
+          {array.map(({ link }) => (
             <li
               className="my-2 uppercase cursor-pointer hover:scale-125 duration-200"
-              key={id}
+              key={link}
             >
-              <Link to={link} smooth={true} duration={900}>
+              <Link to={link} smooth={true} duration={900} onClick={() => setNav(false)}>
                 {link}
               </Link>
             </li>

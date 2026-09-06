@@ -4,7 +4,8 @@ import { useTypewriter, Cursor } from "react-simple-typewriter";
 import { Download } from "lucide-react";
 import { BackgroundGradient } from "./ui/background-gradient";
 
-const RESUME_URL = "/Ankush_Maurya_Resume.pdf";
+const RESUME_URL =
+  "https://drive.google.com/file/d/1xZAKFFRjgC4KamCXTwTmL8pPnWAjZXqt/view?usp=sharing";
 
 const Home = () => {
   const [text] = useTypewriter({
@@ -15,54 +16,81 @@ const Home = () => {
   });
 
   return (
-    <div className="h-[500px] z-20" id="home">
-      <div className="text-white w-[45%] absolute top-[130px] left-[100px]">
-        <h1 className="text-[45px] font-semibold text-[#ff0044]" id="greeting">
-          Hello!
-        </h1>
-        <h2 className=" font-bold" id="Name">
-          I'm Ankush Maurya
-        </h2>
-        <h3 className="text-[30px] text-[paleturquoise]" id="profile">
-          A{" "}
-          <span className="text-[30px] text-[paleturquoise]" id="typewriter">
-            {text}
-          </span>
-          <span>
-            <Cursor />
-          </span>
-        </h3>
-
-        <p className="text-[18px] my-4 text-[lightgray]" id="about-me">
-        Proficient in frontend development technologies including React.js, JavaScript, and Tailwind CSS, with expertise in building high-performance, responsive, and visually appealing web applications. Skilled in optimizing UI/UX, implementing modern design principles, and ensuring seamless user interactions across devices.
-        </p>
-        <a
-          href={RESUME_URL}
-          download="Ankush_Maurya_Resume.pdf"
-          className="hover:cursor-pointer z-100"
-        >
-          <div
-            className="inline-flex h-12 animate-shimmer items-center justify-center rounded-lg bg-[linear-gradient(110deg,#000103,45%,#1e2631,55%,#000103)] bg-[length:200%_100%] px-3 font-medium text-white transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-slate-50"
-            id="download-btn"
+    <section
+      className="relative z-20 min-h-[100svh] flex items-center pt-28 pb-10 px-5 sm:px-10 lg:px-16"
+      id="home"
+    >
+      <div className="w-full max-w-7xl mx-auto flex flex-col-reverse lg:flex-row items-center justify-between gap-8 lg:gap-12">
+        <div className="text-white w-full lg:w-[52%] text-center lg:text-left">
+          <h1
+            className="text-[32px] sm:text-[40px] lg:text-[45px] font-semibold text-[#ff0044]"
+            id="greeting"
           >
-            Download Resume
-            <Download className="ml-2" id="download-icon" />
-          </div>
-        </a>
+            Hello!
+          </h1>
+          <h2
+            className="font-bold text-[24px] sm:text-[32px] lg:text-[38px]"
+            id="Name"
+          >
+            I'm Ankush Maurya
+          </h2>
+          <h3
+            className="text-[18px] sm:text-[24px] lg:text-[30px] text-[paleturquoise]"
+            id="profile"
+          >
+            A{" "}
+            <span
+              className="text-[18px] sm:text-[24px] lg:text-[30px] text-[paleturquoise]"
+              id="typewriter"
+            >
+              {text}
+            </span>
+            <span>
+              <Cursor />
+            </span>
+          </h3>
+
+          <p
+            className="text-[14px] sm:text-[16px] lg:text-[18px] my-4 text-[lightgray] max-w-xl mx-auto lg:mx-0"
+            id="about-me"
+          >
+            Proficient in frontend development technologies including React.js,
+            JavaScript, and Tailwind CSS, with expertise in building
+            high-performance, responsive, and visually appealing web
+            applications. Skilled in optimizing UI/UX, implementing modern
+            design principles, and ensuring seamless user interactions across
+            devices.
+          </p>
+          <a
+            href={RESUME_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex hover:cursor-pointer z-10"
+          >
+
+            <div
+              className="inline-flex h-12 min-w-[200px] animate-shimmer items-center justify-center rounded-lg border border-white/25 bg-[linear-gradient(110deg,#000103,45%,#1e2631,55%,#000103)] bg-[length:200%_100%] px-6 font-medium text-white transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-slate-50"
+              id="download-btn"
+            >
+              View Resume
+              <Download className="ml-2 h-5 w-5 shrink-0" id="download-icon" />
+            </div>
+          </a>
+        </div>
+        <div
+          className="relative shrink-0 w-[210px] sm:w-[250px] md:w-[280px] lg:w-[300px]"
+          id="hero-img"
+        >
+          <BackgroundGradient className="rounded-[15px] max-w-sm overflow-hidden bg-white dark:bg-zinc-900">
+            <img
+              src={ProfileImg}
+              alt="Profile img"
+              className="w-full rounded-lg"
+            />
+          </BackgroundGradient>
+        </div>
       </div>
-      <div
-        className="relative top-[165px] float-right right-[130px]"
-        id="hero-img"
-      >
-        <BackgroundGradient className="rounded-[15px] max-w-sm overflow-hidden bg-white dark:bg-zinc-900">
-          <img
-            src={ProfileImg}
-            alt="Profile img"
-            className="w-[300px] rounded-lg z-9"
-          />
-        </BackgroundGradient>
-      </div>
-    </div>
+    </section>
   );
 };
 

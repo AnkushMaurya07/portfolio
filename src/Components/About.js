@@ -7,7 +7,7 @@ import { CardContainer } from "./ui/3d-card";
 
 const About = () => {
   return (
-    <div className="flex flex-col z-20 items-center justify-center mt-8 mb-14 sm:mb-2 " id="about">
+    <div className="flex flex-col z-20 items-center justify-center mt-8 mb-14 px-5 sm:px-8 sm:mb-2 " id="about">
       <h6 className="text-white text-[15px] font-semibold uppercase text-center  ">
         Get to know
       </h6>
@@ -17,10 +17,10 @@ const About = () => {
       >
         About Me
       </h3>
-      <div className="flex  items-center justify-evenly " id="about-div">
-      <CardContainer className="inter-var"><img src={memoji} alt="memoji" className="h-[400px]" id="memoji" /></CardContainer>
+      <div className="flex flex-col lg:flex-row items-center justify-evenly w-full max-w-6xl" id="about-div">
+      <CardContainer className="inter-var"><img src={memoji} alt="memoji" className="h-[230px] sm:h-[300px] lg:h-[400px]" id="memoji" /></CardContainer>
         <div
-          className="text-white text-[17px] w-[50%]  mt-[60px] "
+          className="text-white text-[15px] sm:text-[17px] w-full lg:w-[50%] mt-4 lg:mt-[60px] text-center lg:text-left px-1"
           id="about-text"
         >
           <p>
@@ -44,7 +44,7 @@ const About = () => {
           >
             Lets Connect!
           </h3>
-          <div className="flex justify-between text-white items-center w-[200px] mt-6 ">
+          <div className="flex justify-center lg:justify-between text-white items-center w-[200px] mt-6 mx-auto lg:mx-0 ">
             <LinkPreview url="https://www.linkedin.com/in/ankush-maurya-88342816a/">
               <a
                 href="https://www.linkedin.com/in/ankush-maurya-88342816a/"

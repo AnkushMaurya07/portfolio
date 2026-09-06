@@ -10,6 +10,11 @@
   html {
     font-family: "Raleway", sans-serif;
     z-index: 0;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
   }
 }
 
@@ -34,14 +39,6 @@
 
 /* Media queries */
 @media (max-width: 984px) {
-  #hero-img {
-    right: 80px;
-    width: 250px;
-  }
-  #home div:first-child {
-    left: 75px;
-  }
-
   #about-text {
     font-size: 15px;
   }
@@ -50,125 +47,26 @@
     margin-left: 0.5rem;
     margin-right: 0.5rem;
   }
-  #project-image {
-    width: 45%;
-  }
   #project-text {
-    font-size: 15px;
-  }
-  #memoji {
-    height: 300px;
-  }
-  #contacts {
-    margin: 0 100px;
-  }
-  #greeting {
-    font-size: 40px;
-  }
-  #Name {
-    font-size: 35px;
-  }
-  #profile {
-    font-size: 25px;
-  }
-  #typewriter {
-    font-size: 25px;
-  }
-  #about-me {
     font-size: 15px;
   }
 }
 
 @media (max-width: 720px) {
-  #hero-img {
-    right: 75px;
-    width: 200px;
-  }
-  #greeting {
-    font-size: 35px;
-  }
-  #Name {
-    font-size: 30px;
-  }
-  #profile {
-    font-size: 20px;
-  }
-  #typewriter {
-    font-size: 20px;
-  }
-  #about-me {
-    font-size: 13px;
-  }
-  #home div:first-child {
-    top: 160px;
-  }
-  #download-btn {
-    font-size: 13px;
-    padding: 6px;
-  }
-  #download-icon {
-    width: 20px;
-  }
   #about {
     margin-top: 5px;
   }
   #about-text {
     font-size: 13px;
   }
-  #memoji {
-    height: 250px;
-  }
   #project-text {
     font-size: 13px;
-  }
-  #contacts {
-    flex-direction: column;
-  }
-  #contact form input {
-    width: 350px;
-  }
-  #contact form textarea {
-    width: 350px;
   }
 }
 
 @media (max-width: 660px) {
   #logo {
     font-size: 40px;
-  }
-  #home {
-    height: 400px;
-  }
-  #hero-img {
-    display: none;
-  }
-  #home div:first-child {
-    top: 119px;
-    width: 72%;
-    left: 14%;
-    text-align: center;
-  }
-  #download-btn {
-    font-size: 13px;
-    padding: 5px;
-  }
-  #greeting {
-    font-size: 30px;
-  }
-  #Name {
-    font-size: 25px;
-  }
-  #profile {
-    font-size: 16px;
-  }
-  #typewriter {
-    font-size: 16px;
-  }
-  #about-me {
-    font-size: 12px;
-  }
-  #download-icon {
-    width: 17px;
   }
   #about-text {
     font-size: 12px;
@@ -177,13 +75,8 @@
     font-size: 20px;
   }
   .icons {
-    width: 20px;
-  }
-  #about-text div {
-    width: 150px;
-  }
-  #memoji {
-    height: 230px;
+    width: 22px;
+    height: 22px;
   }
   #heading {
     font-size: 25px;
@@ -193,39 +86,15 @@
   }
   #icon {
     width: 20px;
-  }
-  #project-div {
-    flex-direction: column;
+    height: 20px;
   }
   #Project-heading {
     font-size: 1.3rem;
-  }
-  #project-image {
-    width: 75%;
-    margin-top: 1.5rem;
-    margin-left: 0px;
-  }
-  #project-text {
-    width: 70%;
-  }
-  #project-buttons {
-    width: 100%;
-    justify-content: space-evenly;
   }
   #buttons button {
     font-size: 13px;
     margin: 10px;
     padding: 6px;
-  }
-  #contact form input {
-    width: 300px;
-    font-size: 15px;
-    padding: 5px;
-  }
-  #contact form textarea {
-    width: 300px;
-    font-size: 15px;
-    padding: 5px;
   }
   #contact form label {
     font-size: 15px;
@@ -236,61 +105,20 @@
     margin-top: 4px;
     flex-direction: column;
   }
-  #contacts p {
-    font-size: 15px;
-  }
   #role-description li {
     font-size: 14px;
   }
 }
 
 @media (max-width: 548px) {
-  #hero-img {
-    display: none;
-  }
-  #home div:first-child {
-    top: 119px;
-    width: 72%;
-    left: 14%;
-    text-align: center;
-  }
-  #download-btn {
-    font-size: 13px;
-    padding: 5px;
-    margin: auto;
-  }
-  #home {
-    height: 420px;
-  }
-  #about-div {
-    flex-direction: column;
-    text-align: center;
-  }
-  #about-text div {
-    width: 75%;
-    position: absolute;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
   #Project-heading {
     font-size: 1.5rem;
   }
-  #project-text {
-    width: 80%;
-    text-align: center;
-  }
   .icons {
-    width: 45px;
+    width: 28px;
+    height: 28px;
   }
-  #about-text {
-    width: 75%;
-  }
-
-  #project-image {
-    width: 80%;
-  }
-  #tech-button{
+  #tech-button {
     margin: 6px;
     font-size: 12px;
   }

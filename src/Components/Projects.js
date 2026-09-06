@@ -119,17 +119,17 @@ const Projects = () => {
       {projects.map((project, index) => (
         <div
           key={project.name}
-          className={`flex ${
-            project.reverse ? "flex-row-reverse" : ""
-          } justify-evenly my-16 mx-10 items-center`}
+          className={`flex flex-col lg:flex-row ${
+            project.reverse ? "lg:flex-row-reverse" : ""
+          } justify-evenly my-10 sm:my-16 mx-4 sm:mx-10 items-center`}
           id="project-div"
         >
-          <div id="project-image" className="w-[47%]">
+          <div id="project-image" className="w-full max-w-xl lg:w-[47%]">
             <CardContainer className="inter-var">
               <ProjectImage project={project} />
             </CardContainer>
           </div>
-          <div className="text-white text-[16px] w-[42%] mt-8" id="project-text">
+          <div className="text-white text-[15px] sm:text-[16px] w-full lg:w-[42%] mt-6 lg:mt-8 px-1" id="project-text">
             <h3 className="text-[32px] font-bold mb-2" id="Project-heading">
               {project.name}
             </h3>
@@ -143,7 +143,7 @@ const Projects = () => {
               </p>
             ))}
             <br />
-            <div className="flex justify-between w-[290px]" id="project-buttons">
+            <div className="flex flex-wrap gap-3 justify-center sm:justify-between w-full sm:w-[290px]" id="project-buttons">
               {project.liveURL && (
                 <a href={project.liveURL} target="_blank" rel="noreferrer">
                   <button className="flex items-center bg-white p-1.5 font-semibold text-black rounded-md hover:bg-gray-100 hover:scale-105 duration-200">
