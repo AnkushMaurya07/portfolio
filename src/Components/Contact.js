@@ -44,10 +44,13 @@ const Contact = () => {
           email: formData.email,
           subject: formData.subject,
           message: formData.message,
+        
           _subject: `Portfolio contact from ${formData.name}`,
           _replyto: formData.email,
           _captcha: "false",
           _template: "table",
+        
+          _url: "https://portfolio-ankush-gamma.vercel.app/",
         }),
       });
 
