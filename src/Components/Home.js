@@ -5,11 +5,15 @@ import { Download } from "lucide-react";
 import { BackgroundGradient } from "./ui/background-gradient";
 
 const RESUME_URL =
-  "https://drive.google.com/file/d/1xZAKFFRjgC4KamCXTwTmL8pPnWAjZXqt/view?usp=sharing";
+  "https://drive.google.com/file/d/1W4whNZRt84fwPUNDyxNLSlUUzjSvRQOu/view?usp=drive_link";
 
 const Home = () => {
   const [text] = useTypewriter({
-    words: ["Frontend developer", "Software developer", "React.js developer"],
+    words: [
+      "Full-Stack Developer",
+      "React.js Engineer",
+      "Frontend-Focused Developer",
+    ],
     loop: {},
     typeSpeed: 80,
     deleteSpeed: 50,
@@ -54,12 +58,11 @@ const Home = () => {
             className="text-[14px] sm:text-[16px] lg:text-[18px] my-4 text-[lightgray] max-w-xl mx-auto lg:mx-0"
             id="about-me"
           >
-            Proficient in frontend development technologies including React.js,
-            JavaScript, and Tailwind CSS, with expertise in building
-            high-performance, responsive, and visually appealing web
-            applications. Skilled in optimizing UI/UX, implementing modern
-            design principles, and ensuring seamless user interactions across
-            devices.
+            Full-Stack Developer with strong frontend expertise, focused on building
+            production-ready web applications using React.js, TypeScript, Redux,
+            Django, PostgreSQL, and modern deployment workflows. I enjoy taking
+            ideas from product requirements to scalable interfaces, API integration,
+            database design, and deployment in real-world business environments.
           </p>
           <a
             href={RESUME_URL}

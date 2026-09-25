@@ -54,6 +54,12 @@ const Experience = () => {
         </h3>
 
         <div className="mt-6 max-w-4xl mx-auto space-y-12 px-4">
+          <div className="text-center mb-8">
+            <p className="text-[paleturquoise] text-sm sm:text-base uppercase tracking-[0.2em] font-medium">
+              Full-Stack Developer • Frontend-first
+            </p>
+          </div>
+
           {/* Yobisys Experience */}
           <motion.div
             className="bg-gray-800/50 p-6 rounded-lg border border-gray-700"
@@ -73,7 +79,7 @@ const Experience = () => {
                 />
                 <div>
                   <h4 className="text-white text-[18px] sm:text-[24px] font-semibold">Yobisys Software Solutions Pvt. Ltd.</h4>
-                  <p className="text-[paleturquoise] text-[14px] sm:text-[16px]">Software Development Engineer</p>
+                  <p className="text-[paleturquoise] text-[14px] sm:text-[16px]">Frontend Engineer • Full-Stack Product Development</p>
                 </div>
               </div>
               <p className="text-white text-[14px] sm:text-[18px] font-medium">(July, 2024 - May, 2026)</p>
@@ -88,56 +94,42 @@ const Experience = () => {
               <motion.li variants={itemVariants} className="flex items-start gap-2">
                 <span className="text-[paleturquoise] mt-1">•</span>
                 <span>
-                  Engineered and maintained enterprise-grade ERP and e-commerce platforms using React.js, TypeScript, Redux Toolkit, and REST APIs, delivering scalable frontend solutions for customer management, workflow automation, and business operations.
+                  Built production ERP and e-commerce applications using React.js, TypeScript, Redux Toolkit, and REST APIs, delivering scalable user interfaces for customer management, workflow automation, and business operations.
                 </span>
               </motion.li>
 
               <motion.li variants={itemVariants} className="flex items-start gap-2">
                 <span className="text-[paleturquoise] mt-1">•</span>
                 <span>
-                  Owned features throughout the complete software development lifecycle, including requirement analysis, technical design, implementation, testing, deployment, and continuous enhancements within Agile development cycles.
+                  Owned features end-to-end from requirement understanding and technical design to implementation, testing, deployment, and production support in Agile delivery cycles.
                 </span>
               </motion.li>
 
               <motion.li variants={itemVariants} className="flex items-start gap-2">
                 <span className="text-[paleturquoise] mt-1">•</span>
                 <span>
-                  Partnered with product managers, business stakeholders, UI/UX designers, backend engineers, and cross-functional teams to plan features, conduct client demonstrations, and deliver production-ready solutions aligned with business objectives.
+                  Implemented secure JWT authentication, RBAC, protected routes, and role-specific workflows across enterprise modules used by multiple business roles.
                 </span>
               </motion.li>
 
               <motion.li variants={itemVariants} className="flex items-start gap-2">
                 <span className="text-[paleturquoise] mt-1">•</span>
                 <span>
-                  Designed and delivered enquiry, quotation, customer management, follow-up, and workflow automation modules processing 100+ monthly enquiries, reducing manual operational effort by approximately 35%.
+                  Worked on enquiry management, quotation workflows, customer follow-ups, dashboards, and automation features that reduced manual processing effort and improved business efficiency.
                 </span>
               </motion.li>
 
               <motion.li variants={itemVariants} className="flex items-start gap-2">
                 <span className="text-[paleturquoise] mt-1">•</span>
                 <span>
-                  Designed reusable component architecture, implemented custom React Hooks, and built scalable state management patterns using Redux Toolkit, improving maintainability and reducing unnecessary component re-renders by approximately 25%.
+                  Designed reusable component architecture and efficient state management patterns, improving maintainability, reducing unnecessary re-renders, and enhancing frontend performance.
                 </span>
               </motion.li>
 
               <motion.li variants={itemVariants} className="flex items-start gap-2">
                 <span className="text-[paleturquoise] mt-1">•</span>
                 <span>
-                  Implemented secure JWT authentication, Role-Based Access Control (RBAC), protected routing, and role-specific workflows across multiple ERP user roles.
-                </span>
-              </motion.li>
-
-              <motion.li variants={itemVariants} className="flex items-start gap-2">
-                <span className="text-[paleturquoise] mt-1">•</span>
-                <span>
-                  Troubleshot and resolved frontend issues across browsers and devices while optimizing rendering performance, API interactions, and application responsiveness to improve overall user experience.
-                </span>
-              </motion.li>
-
-              <motion.li variants={itemVariants} className="flex items-start gap-2">
-                <span className="text-[paleturquoise] mt-1">•</span>
-                <span>
-                  Built responsive React.js applications during internship projects by developing reusable UI components, integrating REST APIs, and delivering maintainable frontend solutions for client projects.
+                  Collaborated closely with backend teams, product managers, designers, and clients to align implementation with business goals while handling API integration and production deployment support.
                 </span>
               </motion.li>
             </motion.ul>
@@ -177,23 +169,23 @@ const Experience = () => {
             >
               <motion.li variants={itemVariants} className="flex items-start gap-2">
                 <span className="text-[paleturquoise] mt-1">•</span>
-                <span>Collaborated with cross-functional teams to design and implement end-to-end user flows.</span>
+                <span>Developed responsive frontend modules for business applications using React.js and modern UI patterns.</span>
               </motion.li>
               <motion.li variants={itemVariants} className="flex items-start gap-2">
                 <span className="text-[paleturquoise] mt-1">•</span>
-                <span>Developed responsive frontend modules using React.js.</span>
+                <span>Collaborated with cross-functional teams to translate business requirements into user-friendly interfaces and end-to-end product flows.</span>
               </motion.li>
               <motion.li variants={itemVariants} className="flex items-start gap-2">
                 <span className="text-[paleturquoise] mt-1">•</span>
-                <span>Built dynamic forms and optimized user interaction flows.</span>
+                <span>Built dynamic forms, optimized interaction flows, and improved usability across client-facing features.</span>
               </motion.li>
               <motion.li variants={itemVariants} className="flex items-start gap-2">
                 <span className="text-[paleturquoise] mt-1">•</span>
-                <span>Integrated REST APIs using Axios.</span>
+                <span>Integrated REST APIs using Axios and supported frontend-backend data synchronization in client projects.</span>
               </motion.li>
               <motion.li variants={itemVariants} className="flex items-start gap-2">
                 <span className="text-[paleturquoise] mt-1">•</span>
-                <span>Debugged issues and delivered features within deadlines.</span>
+                <span>Debugged issues, improved implementation quality, and delivered features within deadlines in a fast-paced team environment.</span>
               </motion.li>
             </motion.ul>
           </motion.div>

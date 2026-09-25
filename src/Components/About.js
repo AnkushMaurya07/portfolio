@@ -24,15 +24,11 @@ const About = () => {
           id="about-text"
         >
           <p>
-          Focused on building visually appealing, responsive, and high-performance web applications with expertise in React.js, JavaScript, and Tailwind CSS. Strong attention to detail ensures seamless user experiences across devices, prioritizing both functionality and design. Experienced in developing custom websites for clients, with a deep understanding of optimizing UI/UX and managing frontend workflows efficiently. Dedicated to continuous improvement and staying current with modern frontend technologies and best practices.
-
-
+            I am Ankush Maurya, a Full-Stack Developer with around 2 years of professional experience building production web applications. My core strength lies in frontend engineering with React.js, TypeScript, JavaScript, Redux, and modern UI architecture, while my backend exposure includes Python, Django, Django REST Framework, REST APIs, PostgreSQL, and deployment workflows on AWS and Linux-based infrastructure.
           </p>
           <br />
           <p>
-            I focus on user experience, customizing every part of the website
-            for seamless interaction. My
-            curiosity fuels my drive to learn and grow in technology.
+            I have worked on ERP and e-commerce products, built scalable interfaces for business workflows, integrated APIs, implemented authentication and role-based access, optimized frontend performance, and supported deployments in production environments. My work spans the full application stack, with a strong focus on clean architecture, maintainability, and user experience.
           </p>
           <br />
           <p>
